@@ -1,0 +1,6 @@
+rm seniormonitor.log
+touch seniormonitor.log
+tail -f seniormonitor.log
+
+
+
